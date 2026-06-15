@@ -1,0 +1,144 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI,sans-serif;
+}
+
+body{
+  background:#f5f7fb;
+}
+
+.navbar{
+  background:#0f172a;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+
+.hero{
+  text-align:center;
+  padding:70px 20px;
+  background:linear-gradient(135deg,#2563eb,#3b82f6);
+  color:white;
+}
+
+.hero h1{
+  font-size:48px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:18px;
+  margin-bottom:25px;
+}
+
+.search-box{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.search-box input{
+  width:350px;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+}
+
+.search-box button{
+  padding:14px 20px;
+  background:#10b981;
+  color:white;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.games-section{
+  text-align:center;
+  padding:40px 20px;
+}
+
+.games{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.games span{
+  background:#2563eb;
+  color:white;
+  padding:10px 18px;
+  border-radius:30px;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  padding:20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+.stat-card{
+  background:white;
+  text-align:center;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.players-section{
+  padding:40px 20px;
+}
+
+.players-section h2{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+  color:#2563eb;
+  margin-bottom:10px;
+}
+
+.card p{
+  margin:8px 0;
+}
+
+.request-btn{
+  width:100%;
+  margin-top:15px;
+  padding:12px;
+  background:#10b981;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.footer{
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  padding:30px;
+  margin-top:40px;
+}
